@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Our Plans</title>
+  <style>
+    body {
+      background-color: #eef1f6;
+      font-family: sans-serif;
+    }
+    h1 {
+      text-align: center;
+    }
+    .row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 16px;
+    }
+    .card {
+      background-color: white;
+      width: 220px;
+      padding: 20px;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+      text-align: center;
+      position: relative;
+    }
+    .popular {
+      border: 2px solid #6366f1;
+    }
+    .price {
+      font-size: 28px;
+      font-weight: bold;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    button {
+      background-color: #6366f1;
+      color: white;
+      border: none;
+      padding: 12px;
+      width: 100%;
+      border-radius: 10px;
+      font-size: 16px;
+    }
+    button:active {
+      background-color: darkblue;
+    }
+    @media (hover: hover) {
+      button:hover {
+        background-color: darkblue;
+      }
+    }
+    .tag {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      z-index: 1;
+      background-color: red;
+      color: white;
+      padding: 2px 10px;
+      border-radius: 20px;
+      font-size: 13px;
+    }
+    .card img {
+      width: 100%;
+      border-radius: 12px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Our Plans</h1>
+  <div class="row">
+    <div class="card">
+      <h2>Basic</h2>
+      <p class="price">$10</p>
+      <ul>
+        <li>1 project</li>
+        <li>Email support</li>
+        <li>1 GB storage</li>
+      </ul>
+      <button type="button">Choose</button>
+    </div>
+    <div class="card popular">
+      <span class="tag">best offer</span>
+      <img src="https://picsum.photos/id/237/300/200" alt="image">
+      <h2>Pro</h2>
+      <p class="price">$25</p>
+      <ul>
+        <li>10 projects</li>
+        <li>Chat support</li>
+        <li>20 GB storage</li>
+      </ul>
+      <button type="button">Choose</button>
+    </div>
+    <div class="card">
+      <h2>Premium</h2>
+      <p class="price">$50</p>
+      <ul>
+        <li>Unlimited projects</li>
+        <li>Phone support</li>
+        <li>100 GB storage</li>
+      </ul>
+      <button type="button">Choose</button>
+    </div>
+  </div>
+</body>
+</html>

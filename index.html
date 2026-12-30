@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Sneh Shukla, a first-year B.Com student learning web development.">
+  <title>Sneh Shukla | Portfolio</title>
+  <style>
+    body{
+      background-color: lightblue;
+      font-family: sans-serif;
+    }
+    h1{
+      background-color: whitesmoke;
+      color:blue;
+      text-align: center;
+    }
+    nav{
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+    }
+    a{
+      color: blue;
+      text-decoration: none;
+    }
+    @media (hover:hover) {
+      a:hover{
+        text-decoration: underline;
+      }
+    }
+    .profile {
+      width:100px;
+      height:100px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    form{
+      padding: 20px;
+    }
+    input{
+      padding: 4px;
+      margin:2px;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    .project img{
+      width:100px;
+      border-radius:20px;
+      box-shadow: 0 5px 20px blueviolet;
+      margin-bottom:10px;
+      padding: 12px;
+    }
+    .project {
+      background-color: #f5f5f5;
+      padding: 12px;
+      border-radius: 12px;
+      margin-bottom: 12px;
+    }
+    .card{
+      background-color: white;
+      padding: 12px;
+      border-radius:20px;
+      box-shadow:0 5px 20px green;
+      margin: 10px;
+    }
+    textarea{
+      width:100%;
+      box-sizing: border-box;
+    }
+    footer{
+      display:flex;
+      justify-content: space-between;
+      padding:20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 id="top"><strong>Sneh Shukla</strong></h1>
+    <p>I am a first-year B.Com student learning web development.</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skill">Skills</a>
+    <a href="#project">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section class="card">
+      <h2 id="about">About</h2>
+      <img class="profile" src="1000238030-clean.png" alt="Photo of Sneh Shukla">
+      <p>I like trying new things and I am goal-oriented.</p>
+    </section>
+
+    <section class="card">
+      <h2 id="skill">Skills</h2>
+      <ol>
+        <li>Coding
+          <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+          </ul>
+        </li>
+        <li>Marketing
+          <ul>
+            <li>3 months of experience</li>
+          </ul>
+        </li>
+        <li>Communication</li>
+        <li>Observation</li>
+        <li>Team player</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2 id="project">Projects</h2>
+      <p>These are my two projects.</p>
+      <div class="project">
+        <img src="Screenshot_20261228_121346.jpg" alt="Screenshot of the Mountain Escape card">
+        <h3>Mountain Escape</h3>
+        <p>A travel card with a photo, a price and a Book Now button.</p>
+        <a href="index 1.html">View project</a>
+      </div>
+
+      <div class="project">
+        <h3>Pricing Page</h3>
+        <p>A three-plan pricing page built with Flexbox.</p>
+        <a href="index 2.html">View project</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 id="contact">Contact</h2>
+      <form>
+        <label for="name">Name</label>
+        <input type="text" id="name">
+        <label for="email">Email</label>
+        <input type="email" id="email" required placeholder="test@example.com">
+        <label for="message">Message</label>
+        <textarea name="message" id="message" rows="8" cols="40" placeholder="Write your message"></textarea>
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Sneh Shukla
+    <a href="#top">Top</a>
+  </footer>
+</body>
+</html>
